@@ -1,0 +1,8 @@
+{
+  "name": "MyCycle – دورتي",
+  "description": "Multilingual offline-first menstrual cycle tracker, smart period & ovulation predictor, interactive calendar, and private wellness diary in Arabic, French, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
